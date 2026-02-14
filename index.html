@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aadi Tech Hub | Enterprise Cybersecurity</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+font-family:'Orbitron',sans-serif;
+background:linear-gradient(135deg,#04070f,#0b1b34);
+color:white;
+overflow-x:hidden;
+}
+
+/* Animated Grid */
+body::before{
+content:"";
+position:fixed;
+width:100%;
+height:100%;
+background-image:linear-gradient(#00f7ff20 1px,transparent 1px),
+linear-gradient(90deg,#00f7ff20 1px,transparent 1px);
+background-size:40px 40px;
+animation:gridMove 25s linear infinite;
+z-index:-1;
+}
+@keyframes gridMove{
+from{background-position:0 0;}
+to{background-position:40px 40px;}
+}
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+backdrop-filter:blur(10px);
+}
+.logo{
+color:#00f7ff;
+font-weight:600;
+}
+nav a{
+margin-left:25px;
+text-decoration:none;
+color:white;
+font-size:14px;
+}
+nav a:hover{color:#00f7ff;}
+
+.hero{
+text-align:center;
+padding:160px 20px;
+}
+.hero h1{
+font-size:3rem;
+background:linear-gradient(90deg,#00f7ff,#4e9eff);
+-webkit-background-clip:text;
+color:transparent;
+}
+.hero p{
+margin-top:20px;
+opacity:0.8;
+}
+
+section{
+padding:100px 60px;
+text-align:center;
+}
+.section-title{
+color:#00f7ff;
+margin-bottom:50px;
+font-size:2rem;
+}
+
+.grid{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:30px;
+}
+.card{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(15px);
+padding:35px;
+width:280px;
+border-radius:20px;
+transition:0.3s;
+}
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 25px #00f7ff;
+}
+
+.contact form{
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+input,textarea{
+padding:12px;
+border-radius:10px;
+border:none;
+}
+
+.cta{
+padding:14px 30px;
+border-radius:30px;
+border:none;
+background:#00f7ff;
+font-weight:bold;
+cursor:pointer;
+margin-top:15px;
+}
+.cta:hover{box-shadow:0 0 20px #00f7ff;}
+
+footer{
+text-align:center;
+padding:30px;
+background:#04070f;
+opacity:0.7;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">Aadi Tech Hub (Cybersecurity)</div>
+<nav>
+<a href="#services">सेवाएँ</a>
+<a href="#tools">टूल्स</a>
+<a href="#contact">संपर्क</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>एंटरप्राइज साइबर सुरक्षा</h1>
+<p>इंटेलिजेंस आधारित खतरा सुरक्षा और जोखिम प्रबंधन</p>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<div class="section-title">हमारी सेवाएँ</div>
+<div class="grid">
+
+<div class="card">
+<h3>पेनेट्रेशन टेस्टिंग</h3>
+<p>हमलावरों से पहले कमजोरियों की पहचान।</p>
+</div>
+
+<div class="card">
+<h3>सिक्योरिटी ऑडिट</h3>
+<p>पूरा इंफ्रास्ट्रक्चर जोखिम विश्लेषण।</p>
+</div>
+
+<div class="card">
+<h3>इंसिडेंट रिस्पॉन्स</h3>
+<p>तेज़ खतरा पहचान और रिकवरी।</p>
+</div>
+
+</div>
+</section>
+
+<!-- TOOLS -->
+<section id="tools">
+<div class="section-title">हमारे उपयोग किए जाने वाले टूल्स</div>
+<div class="grid">
+
+<div class="card"><h3>Nmap</h3></div>
+<div class="card"><h3>Metasploit</h3></div>
+<div class="card"><h3>Burp Suite</h3></div>
+<div class="card"><h3>Wireshark</h3></div>
+<div class="card"><h3>Kali Linux</h3></div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+<div class="section-title">संपर्क करें</div>
+<form onsubmit="return submitForm()">
+<input type="text" placeholder="कंपनी का नाम" required>
+<input type="email" placeholder="ईमेल" required>
+<textarea rows="5" placeholder="सुरक्षा संबंधित समस्या"></textarea>
+<button class="cta" type="submit">अनुरोध भेजें</button>
+</form>
+</section>
+
+<footer>
+© 2026 Aadi Tech Hub (Cybersecurity). All Rights Reserved.
+</footer>
+
+<script>
+function submitForm(){
+alert("हमारी टीम आपसे शीघ्र संपर्क करेगी।");
+return false;
+}
+</script>
+
+</body>
+</html>
